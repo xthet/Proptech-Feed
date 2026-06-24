@@ -1,0 +1,188 @@
+[
+	{
+		"pfp": "/images/poster-pfp-1.png",
+		"name": "Maurice U",
+		"vendorType": "Individual",
+		"postType": "General",
+		"timestamp": "Just Now",
+		"content": "How is everyone holding up with the flooding in Lekki this week? Stay safe out there — and let me know if anyone needs a temporary place to crash 🙏",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 8,
+		"commentCount": 8,
+		"shareCount": 0,
+		"bookmarkCount": 2,
+		"hasMedia": false,
+		"mediaCount": 0,
+		"mainLiker": "miracle.h",
+		"forSale": false,
+		"forRent": false,
+		"verified": false,
+		"hasStory": false,
+		"likers": [
+			{ "pfp": "/images/liker-pfp-1.png" },
+			{ "pfp": "/images/liker-pfp-2.png" },
+			{ "pfp": "/images/liker-pfp-3.png" }
+		],
+		"comments": [
+			{
+				"user": "tunde_b",
+				"content": "Roads around Admiralty are still bad. Thanks for checking in 🙏"
+			}
+		],
+		"media": []
+	},
+	{
+		"pfp": "/images/poster-pfp-3.png",
+		"name": "Stranger Dan",
+		"vendorType": "Agent",
+		"postType": "General",
+		"timestamp": "12m",
+		"content": "Newly serviced 3-bedroom apartment with fitted kitchen, parking for 3 cars, and 24/7 power. Inspection opens this Saturday.",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 23,
+		"commentCount": 3,
+		"shareCount": 0,
+		"bookmarkCount": 2,
+		"hasMedia": true,
+		"mediaCount": 1,
+		"mainLiker": "miracle.h",
+		"forSale": true,
+		"forRent": false,
+		"verified": true,
+		"hasStory": false,
+		"likers": [
+			{ "pfp": "/images/liker-pfp-1.png" },
+			{ "pfp": "/images/liker-pfp-2.png" },
+			{ "pfp": "/images/liker-pfp-3.png" }
+		],
+		"comments": [
+			{
+				"user": "miracle.h",
+				"content": "Is the rent negotiable? Interested for my client."
+			}
+		],
+		"media": [
+			{
+				"type": "image",
+				"src": "/images/post-lg-1.png"
+			}
+		]
+	},
+	{
+		"pfp": "/images/poster-pfp-4.png",
+		"name": "Felix Okon",
+		"vendorType": "Individual",
+		"postType": "Property",
+		"timestamp": "15h",
+		"content": "Newly seLooking for a 2-bedroom apartment in Yaba or Akoka. Must have constant water and parking for one car. Moving in by end of next month.rviced 3-bedroom apartment with fitted kitchen, parking for 3 cars, and 24/7 power. Inspection opens this Saturday.",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 1,
+		"commentCount": 0,
+		"shareCount": 0,
+		"bookmarkCount": 0,
+		"hasMedia": false,
+		"mediaCount": 0,
+		"mainLiker": "miracle.h",
+		"forSale": false,
+		"forRent": true,
+		"verified": false,
+		"hasStory": false,
+		"likers": [{ "pfp": "/images/liker-pfp-3.png" }],
+		"comments": [],
+		"media": []
+	},
+	{
+		"pfp": "/images/poster-pfp-2.png",
+		"name": "Boyd From",
+		"vendorType": "Developer",
+		"postType": "Property",
+		"timestamp": "20m",
+		"content": "Newly serviced 3-bedroom apartment with fitted kitchen, parking for 3 cars, and 24/7 power. Inspection opens this Saturday.",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 23,
+		"commentCount": 0,
+		"shareCount": 0,
+		"bookmarkCount": 2,
+		"hasMedia": false,
+		"mediaCount": 0,
+		"mainLiker": "miracle.h",
+		"forSale": false,
+		"forRent": true,
+		"verified": false,
+		"hasStory": false,
+		"likers": [
+			{ "pfp": "/images/liker-pfp-1.png" },
+			{ "pfp": "/images/liker-pfp-2.png" },
+			{ "pfp": "/images/liker-pfp-3.png" }
+		],
+		"comments": [
+			{
+				"user": "miracle.h",
+				"content": "Is the rent negotiable? Interested for my client."
+			}
+		],
+		"media": []
+	},
+	{
+		"pfp": "/images/poster-pfp-5.png",
+		"name": "Ima Ntuen",
+		"vendorType": "Owner",
+		"postType": "Property",
+		"timestamp": "13h",
+		"content": "Newly seLooking for a 2-bedroom apartment in Yaba or Akoka. Must have constant water and parking for one car. Moving in by end of next month.rviced 3-bedroom apartment with fitted kitchen, parking for 3 cars, and 24/7 power. Inspection opens this Saturday.",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 1,
+		"commentCount": 0,
+		"shareCount": 0,
+		"bookmarkCount": 0,
+		"hasMedia": true,
+		"mediaCount": 4,
+		"mainLiker": "miracle.h",
+		"forSale": false,
+		"forRent": true,
+		"verified": false,
+		"hasStory": false,
+		"likers": [{ "pfp": "/images/liker-pfp-3.png" }],
+		"comments": [],
+		"media": [
+			{
+				"type": "video",
+				"src": "/images/post-lg-2.png",
+				"timestamp": "0:20"
+			}
+		]
+	},
+	{
+		"pfp": "/images/poster-pfp-3.png",
+		"name": "Daniel David",
+		"vendorType": "Agent",
+		"postType": "Property",
+		"timestamp": "21h",
+		"content": "Newly serviced 3-bedroom apartment with fitted kitchen, parking for 3 cars, and 24/7 power. Inspection opens this Saturday.",
+		"location": "Lekki Phase 1, Lagos",
+		"likeCount": 23,
+		"commentCount": 0,
+		"shareCount": 0,
+		"bookmarkCount": 2,
+		"hasMedia": true,
+		"mediaCount": 1,
+		"mainLiker": "miracle.h",
+		"forSale": true,
+		"forRent": false,
+		"verified": true,
+		"hasStory": false,
+		"likers": [
+			{ "pfp": "/images/liker-pfp-1.png" },
+			{ "pfp": "/images/liker-pfp-2.png" },
+			{ "pfp": "/images/liker-pfp-3.png" }
+		],
+		"comments": [],
+		"media": [
+			{
+				"type": "video",
+				"src": "/images/post-lg-3.png",
+				"timestamp": "0:20"
+			}
+		]
+	}
+]

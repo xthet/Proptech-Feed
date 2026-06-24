@@ -1,0 +1,236 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+	--base: hsla(0, 0%, 100%, 1);
+	--surface: hsla(0, 0%, 96%, 1);
+	--overlay: hsla(0, 0%, 0%, 0.7);
+	--primary-text: hsla(157, 80%, 17%, 1);
+	--primary-main: hsla(165, 70%, 21%, 1);
+	--blue-text: hsla(214, 81%, 38%, 1);
+	--yellow-text: hsla(41, 100%, 35%, 1);
+	--primary-tint: hsla(150, 100%, 98%, 1);
+	--blue-tint: hsla(215, 100%, 98%, 1);
+	--blue-main: hsla(212, 100%, 63%, 1);
+	--text-secondary: hsla(0, 0%, 26%, 1);
+	--text-tet: hsla(0, 0%, 49%, 1);
+	--text-primary: hsla(0, 0%, 10%, 1);
+	--text-disabled: hsla(0, 0%, 49%, 0.5);
+	--border1: hsla(0, 0%, 0%, 0.05);
+	--selected: hsla(86, 63%, 63%, 1);
+	--foregroundii: hsla(256, 21%, 83%, 1);
+	--text-iwhite: hsla(0, 0%, 100%, 1);
+
+	--font-open-runde: "Open Runde", sans-serif;
+}
+
+.dark {
+	--base: hsla(210, 12%, 7%, 1);
+	--surface: hsla(0, 0%, 9%, 1);
+	--overlay: hsla(0, 0%, 0%, 0.5);
+	--primary-text: hsla(145, 52%, 64%, 1);
+	--primary-main: hsla(152, 51%, 37%, 1);
+	--blue-text: hsla(218, 100%, 78%, 1);
+	--yellow-text: hsla(44, 100%, 70%, 1);
+	--primary-tint: hsla(148, 33%, 8%, 1);
+	--blue-tint: hsla(221, 39%, 11%, 1);
+	--blue-main: hsla(219, 100%, 65%, 1);
+	--text-secondary: hsla(0, 0%, 72%, 1);
+	--text-tet: hsla(0, 0%, 54%, 1);
+	--text-primary: hsla(0, 0%, 96%, 1);
+	--text-disabled: hsla(0, 0%, 54%, 0.8);
+	--border1: hsla(0, 0%, 100%, 0.06);
+	--selected: hsla(137, 33%, 17%, 1);
+	--foregroundii: hsla(256, 21%, 83%, 1);
+	--text-iwhite: hsla(0, 0%, 100%, 1);
+}
+
+@theme inline {
+	--color-primary-main: var(--primary-main);
+	--color-primary-tint: var(--primary-tint);
+	--color-primary-text: var(--primary-text);
+	--color-blue-main: var(--blue-main);
+	--color-blue-tint: var(--blue-tint);
+	--color-blue-text: var(--blue-text);
+	--color-yellow-text: var(--yellow-text);
+	--color-text-primary: var(--text-primary);
+	--color-text-secondary: var(--text-secondary);
+	--color-text-tet: var(--text-tet);
+	--color-text-disabled: var(--text-disabled);
+	--color-text-iwhite: var(--text-iwhite);
+	--color-selected: var(--selected);
+	--color-base: var(--base);
+	--color-surface: var(--surface);
+	--color-overlay: var(--overlay);
+	--color-border1: var(--border1);
+	--color-foregroundii: var(--foregroundii);
+
+	--font-sans: var(--font-open-runde);
+}
+
+body {
+	color: var(--text-primary);
+	font-family: var(--font-open-runde), sans-serif;
+	scroll-behavior: smooth;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	overflow: hidden;
+	background: var(--surface);
+}
+
+@utility hfade {
+	cursor: pointer;
+	transition: opacity 0.3s ease;
+	@apply hover:opacity-80;
+}
+
+@utility watcher-ui {
+	cursor: default;
+	& * {
+		cursor: default !important;
+	}
+}
+
+@utility hscale {
+	@apply hover:scale-102 duration-300 cursor-pointer;
+}
+
+p,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	letter-spacing: 0.6%;
+	line-height: 120%;
+}
+
+/* flexbox */
+@utility fl-tl {
+	display: flex;
+	align-items: flex-start;
+	justify-content: flex-start;
+}
+
+@utility fl-tc {
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+}
+
+@utility fl-tr {
+	display: flex;
+	align-items: flex-start;
+	justify-content: flex-end;
+}
+
+@utility fl-cl {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+}
+
+@utility fl-cc {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+@utility fl-cr {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+@utility fl-bl {
+	display: flex;
+	align-items: flex-end;
+	justify-content: flex-start;
+}
+
+@utility fl-bc {
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+}
+
+@utility fl-br {
+	display: flex;
+	align-items: flex-end;
+	justify-content: flex-end;
+}
+
+@utility fl-sb {
+	justify-content: space-between;
+}
+
+@utility fl-sa {
+	justify-content: space-around;
+}
+
+@utility fl-r {
+	flex-direction: row;
+}
+
+@utility fl-c {
+	flex-direction: column;
+}
+
+*::-webkit-scrollbar,
+html::-webkit-scrollbar {
+	width: 8px;
+}
+
+*::-webkit-scrollbar-track,
+html::-webkit-scrollbar-track {
+	background: var(--surface);
+	border-radius: 0;
+}
+
+*::-webkit-scrollbar-thumb,
+html::-webkit-scrollbar-thumb {
+	background: var(--base);
+	border-radius: 0;
+}
+*::-webkit-scrollbar-thumb:active,
+html::-webkit-scrollbar-thumb:active {
+	background: var(--base);
+	border-radius: 0;
+}
+*::-webkit-scrollbar-thumb:hover,
+html::-webkit-scrollbar-thumb:hover {
+	background: var(--base);
+	border-radius: 0;
+}
+
+.settings-indicator[datatype="monthly"] {
+	transform: translateX(0);
+}
+.settings-indicator[datatype="yearly"] {
+	transform: translateX(calc(100%));
+}
+
+.no-scroll::-webkit-scrollbar {
+	display: none;
+}
+.no-scroll {
+	-ms-overflow-style: none; /* IE and Edge */
+	scrollbar-width: none; /* Firefox */
+}
+
+.pclamp {
+	display: -webkit-box;
+	-webkit-line-clamp: 3; /* number of lines before cutting */
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.dclamp {
+	display: -webkit-box;
+	-webkit-line-clamp: 2; /* number of lines before cutting */
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
