@@ -9,7 +9,6 @@ import {
 	PaperPlaneTiltIcon,
 	SealCheckIcon,
 	TagIcon,
-	UserIcon,
 } from "@phosphor-icons/react"
 import { cn, formatNumber } from "@/lib/utils"
 import type { Post } from "@/lib/types"
